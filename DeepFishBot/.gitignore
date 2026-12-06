@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+config.json
+.venv/
+__pycache__/
+*.pyc
+logs/
+*.lock
+backups/
+runtime/

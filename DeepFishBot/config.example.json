@@ -1,0 +1,33 @@
+{
+  "discord": {
+    "guild_id": 123456789012345678,
+    "authorized_user_ids": [
+      123456789012345678
+    ],
+    "alert_channel_id": null,
+    "response_ephemeral": true,
+    "sync_commands_on_start": true
+  },
+  "macro": {
+    "script_path": "D:\\All macros\\Cursor\\cfischmacro.ahk",
+    "ahk_executable": "C:\\Program Files\\AutoHotkey\\AutoHotkeyU64.exe",
+    "process_names": [
+      "AutoHotkey.exe",
+      "AutoHotkeyU64.exe",
+      "AutoHotkeyU32.exe",
+      "AutoHotkeyA32.exe"
+    ],
+    "startup_timeout_seconds": 30,
+    "command_timeout_seconds": 3,
+    "screenshot_timeout_seconds": 35,
+    "stats_refresh_seconds": 120,
+    "enable_stats_refresh": true
+  },
+  "ipc": {
+    "root": "%TEMP%\\DeepFishControl\\ipc"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "logs\\deepfish-bot.log"
+  }
+}

@@ -1,0 +1,39 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/config.json
+**/Settings.ini
+**/*.local.*
+**/*credentials*
+**/*secret*
+**/*token*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Python environments and generated files
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+
+# Runtime data, logs, locks, backups, and temporary files
+**/logs/
+**/runtime/
+**/backups/
+**/*.log
+**/*.lock
+**/*.tmp
+**/*.temp
+
+# Everything outside the two projects is intentionally excluded.
+*
+!/.gitignore
+!/README.md
+!/AHK/
+!/AHK/DeepFish BETA v1.2.0.ahk
+!/DeepFishBot/
+!/DeepFishBot/**
