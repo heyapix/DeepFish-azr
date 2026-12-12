@@ -5,8 +5,26 @@ DeepFishBot Discord controller.
 
 ## Projects
 
-- `AHK/DeepFish BETA v1.2.0.ahk` — the DeepFish macro.
-- `DeepFishBot/` — the Python Discord bot, IPC layer, monitoring, and tests.
+- `AHK/DeepFish BETA v1.2.1.ahk` - the current DeepFish macro, ported from
+  upstream 1.2.1 while keeping the custom Sentry Mode, Secure Macro, desktop
+  capture, and IPC integration.
+- `AHK/DeepFish BETA v1.2.0.ahk` - the previous upstream release, kept as the
+  merge base for future upstream ports.
+- `DeepFishBot/` - the Python Discord bot that controls the macro over IPC,
+  with status monitoring, Sentry commands, and tests.
+
+## Custom integration
+
+The macro stores its Sentry and Secure Macro state in `Settings.ini` under the
+`[Sentry]` section. DeepFishBot reads that state and sends authenticated IPC
+actions (`sentry_set`, `securemacro_set`) to the running macro.
+
+- Sentry Mode controls desktop capture and process listing.
+- Secure Macro blocks local F1 and GUI control while Discord control remains
+  available.
+
+All bot commands live under `/deepfish`, with Sentry commands nested under
+`/deepfish sentry`.
 
 ## Configuration and secrets
 
@@ -22,3 +40,6 @@ webhook URL.
 
 From `DeepFishBot`, install the dependencies listed in `requirements.txt`,
 configure the environment and JSON settings, then run `python main.py`.
+
+Run `python main.py --check` for a one-shot status check without connecting
+to Discord.

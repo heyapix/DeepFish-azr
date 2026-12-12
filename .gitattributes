@@ -1,0 +1,9 @@
+* text=auto
+*.ahk text eol=crlf
+*.ini text eol=crlf
+*.bat text eol=crlf
+*.vbs text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.example text eol=lf

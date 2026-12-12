@@ -32,8 +32,10 @@
 # Everything outside the two projects is intentionally excluded.
 *
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/AHK/
 !/AHK/DeepFish BETA v1.2.0.ahk
+!/AHK/DeepFish BETA v1.2.1.ahk
 !/DeepFishBot/
 !/DeepFishBot/**
