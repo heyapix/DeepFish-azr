@@ -1,7 +1,9 @@
 # DeepFish Discord Bot
 
-A Discord control bot for the existing DeepFish AutoHotkey macro. Every command
-lives under the `/deepfish` group:
+A Discord control bot for the existing DeepFish AutoHotkey macro. This release
+is compatible with DeepFish BETA v1.2.2 and the custom Sentry Mode and Secure
+Macro integration in this repository. Every command lives under the `/deepfish`
+group:
 
 - `/deepfish status`
 - `/deepfish ss`
