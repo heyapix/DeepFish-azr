@@ -5,10 +5,11 @@ DeepFishBot Discord controller.
 
 ## Projects
 
-- `AHK/DeepFish BETA v1.2.1.ahk` - the current DeepFish macro, ported from
-  upstream 1.2.1 while keeping the custom Sentry Mode, Secure Macro, desktop
+- `AHK/DeepFish BETA v1.2.2.ahk` - the current DeepFish macro, ported from
+  upstream 1.2.2 while keeping the custom Sentry Mode, Secure Macro, desktop
   capture, and IPC integration.
-- `AHK/DeepFish BETA v1.2.0.ahk` - the previous upstream release, kept as the
+- `AHK/DeepFish BETA v1.2.1.ahk` - the previous ported release (upstream 1.2.1).
+- `AHK/DeepFish BETA v1.2.0.ahk` - the original upstream release, kept as the
   merge base for future upstream ports.
 - `DeepFishBot/` - the Python Discord bot that controls the macro over IPC,
   with status monitoring, Sentry commands, and tests.
